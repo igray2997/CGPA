@@ -1,0 +1,5 @@
+﻿  EntryPoint.cpp
+  ExampleWindow.cpp
+  Generating Code...
+LINK : warning LNK4098: defaultlib 'MSVCRT' conflicts with use of other libs; use /NODEFAULTLIB:library
+  CGPA.vcxproj -> F:\CodeProjects\CGPA\x64\Debug\CGPA.exe

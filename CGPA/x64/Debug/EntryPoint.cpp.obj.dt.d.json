@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "f:\\codeprojects\\cgpa\\cgpa\\entrypoint.cpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "f:\\codeprojects\\cgpa\\cgpa\\examplewindow.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

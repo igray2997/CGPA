@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CGPA/CGPA.vcxproj" Id="c5db8ef6-6309-4823-a1b5-8db31ad7b18d" />
+</Solution>
