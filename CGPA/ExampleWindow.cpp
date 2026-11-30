@@ -35,7 +35,8 @@ void ExampleWindow::RunExampleWindow()
     ImGui_ImplOpenGL3_Init("#version 130");
 
     // 4. Main application loop
-    while (!glfwWindowShouldClose(window)) {
+    while (!glfwWindowShouldClose(window)) 
+    {
         glfwPollEvents();
 
         // Start the Dear ImGui frame

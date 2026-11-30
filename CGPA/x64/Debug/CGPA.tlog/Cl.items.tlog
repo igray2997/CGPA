@@ -12,5 +12,7 @@ F:\CodeProjects\CGPA\dependencies\imgui_1.93.1\imgui_demo.cpp;F:\CodeProjects\CG
 F:\CodeProjects\CGPA\dependencies\imgui_1.93.1\imgui_draw.cpp;F:\CodeProjects\CGPA\CGPA\x64\Debug\imgui_draw.obj
 F:\CodeProjects\CGPA\dependencies\imgui_1.93.1\imgui_tables.cpp;F:\CodeProjects\CGPA\CGPA\x64\Debug\imgui_tables.obj
 F:\CodeProjects\CGPA\dependencies\imgui_1.93.1\imgui_widgets.cpp;F:\CodeProjects\CGPA\CGPA\x64\Debug\imgui_widgets.obj
+F:\CodeProjects\CGPA\dependencies\sqlite\shell.c;F:\CodeProjects\CGPA\CGPA\x64\Debug\shell.obj
+F:\CodeProjects\CGPA\dependencies\sqlite\sqlite3.c;F:\CodeProjects\CGPA\CGPA\x64\Debug\sqlite3.obj
 F:\CodeProjects\CGPA\CGPA\EntryPoint.cpp;F:\CodeProjects\CGPA\CGPA\x64\Debug\EntryPoint.obj
 F:\CodeProjects\CGPA\CGPA\ExampleWindow.cpp;F:\CodeProjects\CGPA\CGPA\x64\Debug\ExampleWindow.obj

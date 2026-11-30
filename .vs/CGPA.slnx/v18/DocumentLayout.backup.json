@@ -5,14 +5,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{C5DB8EF6-6309-4823-A1B5-8DB31AD7B18D}|CGPA\\CGPA.vcxproj|F:\\CodeProjects\\CGPA\\CGPA\\EntryPoint.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{C5DB8EF6-6309-4823-A1B5-8DB31AD7B18D}|CGPA\\CGPA.vcxproj|solutionrelative:CGPA\\EntryPoint.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C5DB8EF6-6309-4823-A1B5-8DB31AD7B18D}|CGPA\\CGPA.vcxproj|F:\\CodeProjects\\CGPA\\CGPA\\ExampleWindow.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{C5DB8EF6-6309-4823-A1B5-8DB31AD7B18D}|CGPA\\CGPA.vcxproj|solutionrelative:CGPA\\ExampleWindow.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C5DB8EF6-6309-4823-A1B5-8DB31AD7B18D}|CGPA\\CGPA.vcxproj|F:\\CodeProjects\\CGPA\\CGPA\\ExampleWindow.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{C5DB8EF6-6309-4823-A1B5-8DB31AD7B18D}|CGPA\\CGPA.vcxproj|solutionrelative:CGPA\\ExampleWindow.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,34 +14,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ExampleWindow.cpp",
-              "DocumentMoniker": "F:\\CodeProjects\\CGPA\\CGPA\\ExampleWindow.cpp",
-              "RelativeDocumentMoniker": "CGPA\\ExampleWindow.cpp",
-              "ToolTip": "F:\\CodeProjects\\CGPA\\CGPA\\ExampleWindow.cpp",
-              "RelativeToolTip": "CGPA\\ExampleWindow.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-30T01:38:31.718Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ExampleWindow.h",
-              "DocumentMoniker": "F:\\CodeProjects\\CGPA\\CGPA\\ExampleWindow.h",
-              "RelativeDocumentMoniker": "CGPA\\ExampleWindow.h",
-              "ToolTip": "F:\\CodeProjects\\CGPA\\CGPA\\ExampleWindow.h",
-              "RelativeToolTip": "CGPA\\ExampleWindow.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-30T01:35:03.702Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -58,7 +24,7 @@
               "RelativeDocumentMoniker": "CGPA\\EntryPoint.cpp",
               "ToolTip": "F:\\CodeProjects\\CGPA\\CGPA\\EntryPoint.cpp",
               "RelativeToolTip": "CGPA\\EntryPoint.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-11-30T01:07:38.479Z",
               "EditorCaption": ""

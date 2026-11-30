@@ -77,7 +77,7 @@
       <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
-      <AdditionalIncludeDirectories>$(SolutionDir)dependencies\imgui_1.93.1;$(SolutionDir)dependencies\imgui_1.93.1\backends;$(SolutionDir)dependencies\glfw-3.5.1\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)dependencies\imgui_1.93.1;$(SolutionDir)dependencies\imgui_1.93.1\backends;$(SolutionDir)dependencies\glfw-3.5.1\include;$(SolutionDir)dependencies\sqlite;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -98,7 +98,7 @@
       <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
-      <AdditionalIncludeDirectories>$(SolutionDir)dependencies\imgui_1.93.1;$(SolutionDir)dependencies\imgui_1.93.1\backends;$(SolutionDir)dependencies\glfw-3.5.1\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)dependencies\imgui_1.93.1;$(SolutionDir)dependencies\imgui_1.93.1\backends;$(SolutionDir)dependencies\glfw-3.5.1\include;$(SolutionDir)dependencies\sqlite;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -117,7 +117,7 @@
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
-      <AdditionalIncludeDirectories>$(SolutionDir)dependencies\imgui_1.93.1;$(SolutionDir)dependencies\imgui_1.93.1\backends;$(SolutionDir)dependencies\glfw-3.5.1\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)dependencies\imgui_1.93.1;$(SolutionDir)dependencies\imgui_1.93.1\backends;$(SolutionDir)dependencies\glfw-3.5.1\include;$(SolutionDir)dependencies\sqlite;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -138,7 +138,7 @@
       <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
-      <AdditionalIncludeDirectories>$(SolutionDir)dependencies\imgui_1.93.1;$(SolutionDir)dependencies\imgui_1.93.1\backends;$(SolutionDir)dependencies\glfw-3.5.1\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)dependencies\imgui_1.93.1;$(SolutionDir)dependencies\imgui_1.93.1\backends;$(SolutionDir)dependencies\glfw-3.5.1\include;$(SolutionDir)dependencies\sqlite;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -165,6 +165,8 @@
     <ClCompile Include="..\dependencies\imgui_1.93.1\imgui_draw.cpp" />
     <ClCompile Include="..\dependencies\imgui_1.93.1\imgui_tables.cpp" />
     <ClCompile Include="..\dependencies\imgui_1.93.1\imgui_widgets.cpp" />
+    <ClCompile Include="..\dependencies\sqlite\shell.c" />
+    <ClCompile Include="..\dependencies\sqlite\sqlite3.c" />
     <ClCompile Include="EntryPoint.cpp" />
     <ClCompile Include="ExampleWindow.cpp" />
   </ItemGroup>
