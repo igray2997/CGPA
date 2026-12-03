@@ -4,7 +4,13 @@
         "Source": "f:\\codeprojects\\cgpa\\cgpa\\entrypoint.cpp",
         "ProvidedModule": "",
         "Includes": [
-            "f:\\codeprojects\\cgpa\\cgpa\\examplewindow.h"
+            "f:\\codeprojects\\cgpa\\cgpa\\examplewindow.h",
+            "f:\\codeprojects\\cgpa\\dependencies\\sqlite\\sqlite3.h",
+            "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\stdarg.h",
+            "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\vcruntime.h",
+            "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\sal.h",
+            "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\concurrencysal.h",
+            "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\vadefs.h"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []

@@ -169,9 +169,13 @@
     <ClCompile Include="..\dependencies\sqlite\sqlite3.c" />
     <ClCompile Include="EntryPoint.cpp" />
     <ClCompile Include="ExampleWindow.cpp" />
+    <ClCompile Include="MainWindow.cpp" />
+    <ClCompile Include="ScreenController.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="ExampleWindow.h" />
+    <ClInclude Include="MainWindow.h" />
+    <ClInclude Include="ScreenController.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
